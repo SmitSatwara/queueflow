@@ -21,5 +21,8 @@
 
     <modules>
         <module>services/queue-service</module>
+        <module>services/auth-service</module>
+        <module>services/notification-service</module>
+        <module>services/analytics-service</module>
     </modules>
 </project>
