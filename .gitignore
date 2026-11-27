@@ -26,5 +26,9 @@ replay_pid*
 # Secrets
 .env
 
+# Build output
+target/
+
 # IDE
 .idea/
+*.iml
